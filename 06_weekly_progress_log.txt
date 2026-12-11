@@ -1,0 +1,35 @@
+# Weekly Progress Log
+
+## Example meeting record
+- **Team:** 101444-1
+- **Week:** 3
+- **Meeting date:** 2026-11-12
+- **Attendees:** Areeba Abdullah Khan, Laiba Wahab, Ammara Binte Tariq, Zeeshan Khan
+- **Duration:** 30 minutes
+
+### Completed since last meeting
+Loaded table_13b_national.xlsx (819 rows, 12 columns) and inspected structure and summary statistics.
+
+Cleaned raw Census-2023 rows and columns into clean_data.xlsx (300 rows, 8 columns across 5 regions/provinces and MALE/FEMALE).
+
+Computed literacy rates by locality, province, and sex, as well as male–female literacy gaps, and generated charts.
+
+### Decisions
+Focus on descriptive comparisons of literacy rates and gender literacy gaps across provinces and rural/urban localities.
+
+Use Population and Literate sums across the four age groups (Age_15_24, Age_25_40, Age_41_60, Age_60_plus) to calculate literacy percentages.
+
+Save high-resolution figures (province_table.png, overall_literacy_rate.png, overall_literacy_gap.png, literacy_gap.png) for the report and slides.
+
+### Tasks
+Task	Owner	Due	Status
+Finalize literacy & gap summary tables	Areeba Abdullah Khan	2026-11-14	Complete
+Verify data cleaning & age-group totals	Laiba Wahab	2026-11-14	Complete
+Draft findings, caveats, and final report	Ammara Binte Tariq	2026-11-15	In complete
+Review report and presentation slides	Zeeshan Khan	2026-11-16	complete
+
+### Blockers / help needed
+Confirm whether ISLAMABAD CAPITAL TERRITORY should be grouped with provinces in the final report wording and verify how Literate % rows in the raw sheet compare with calculated Literate / Population totals.
+
+### Next meeting
+2026-12-10
