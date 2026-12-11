@@ -1,0 +1,26 @@
+# Presentation Plan (5 minutes)
+
+## Slide 1 — Question and scope
+**Headline:** How do literacy rates and gender literacy gaps vary across regions and localities in Census-2023?
+Say that the dataset is synthetic and not representative.Introduce table_13b_national.xlsx and the focus on comparing literacy rates and male–female gaps across provinces/territories and rural/urban areas.
+
+## Slide 2 — Data cleaning and structure
+Summarize moving from 819 raw rows and 12 columns to clean_data.xlsx (300 rows, 8 columns) across five regions (KHYBER PAKHTUNKHWA, PUNJAB, SINDH, BALOCHISTAN, ISLAMABAD CAPITAL TERRITORY), three localities, and MALE/FEMALE records.
+## Slide 3 — Locality and regional literacy rates
+Show the locality literacy table (ALL LOCALITIES: 65.9% male vs. 49.1% female; RURAL: 58.3% vs. 37.2%; URBAN: 76.5% vs. 66.8%) and overall_literacy_rate.png / province_table.png.
+
+## Slide 4 — Gender literacy gap
+Present overall_literacy_gap.png and literacy_gap.png, highlighting the overall gap range from 10.4 percentage points in Islamabad Capital Territory to 29.5 percentage points in Khyber Pakhtunkhwa, plus rural vs. urban differences.
+
+## Slide 5 — Limitations and takeaways
+Note that ALL SEXES, TRANSGENDER, and PAKISTAN rows were filtered out in the cleaning step, and close with key takeaways on turning a messy census sheet into clean, visual summaries.
+## Likely questions
+Q: Why were some columns and rows dropped at the start?
+
+A: The raw Excel sheet had unlabelled/extra columns, multi-row headers, and section headings that needed to be separated into clean columns (Province, Locality, Sex, Indicator) before aggregating.
+Q: Which region has the largest gender literacy gap?
+
+A: Khyber Pakhtunkhwa has the largest overall gap (29.5 percentage points) as well as the largest rural (30.8) and urban (22.3) gaps in the computed results.
+Q: Why did you sum the four age columns into Total?
+
+A: To compute combined literacy rates (Literate / Population * 100) across the special age groups (Age_15_24, Age_25_40, Age_41_60, Age_60_plus) for each group combination.
